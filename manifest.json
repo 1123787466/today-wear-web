@@ -1,0 +1,10 @@
+{
+  "name": "今天穿什么",
+  "short_name": "今天穿什么",
+  "description": "本地衣橱搭配与穿搭社区（演示）",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff8f3",
+  "theme_color": "#fff8f3",
+  "lang": "zh-CN"
+}
