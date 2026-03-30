@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://yourusername.github.io/today-wear-web",
+  "homepage": "https://1123787466.github.io/today-wear-web",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
